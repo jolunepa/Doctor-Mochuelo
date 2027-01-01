@@ -23,4 +23,8 @@ Chrome puede tardar un poco en analizar la descarga y Windows puede avisar de qu
 - Clonar discos, solo sobre discos vacíos
 - Ayuda a distancia entre dos PC con Doctor Mochuelo
 
+## Pendrive de rescate (en pruebas)
+
+Para los PC que no arrancan. Descarga [Crear-pendrive-de-rescate.exe](https://github.com/jolunepa/Doctor-Mochuelo/raw/main/Crear-pendrive-de-rescate.exe), mete un pendrive vacío de 2 GB o más y pulsa «Crear pendrive». Después arranca con él el PC averiado.
+
 El programa avisa solo cuando hay una versión nueva. Lee `LEEME.txt`, dentro del zip, antes de usarlo.
